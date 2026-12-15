@@ -208,11 +208,21 @@
       </aside>
     </div>
   </main>
-  <footer class="site-footer"><div class="container">
-    <span>© <span id="year">2026</span> <strong>Romanien Protection Limited</strong>. All rights reserved.</span>
-    <span>Professional Security Services · Lae, Papua New Guinea</span>
-    <div class="social" aria-label="Social media"><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://telegram.org/" target="_blank" rel="noopener noreferrer">Telegram</a></div>
-  </div></footer>
+  
+  <footer>
+    <div class="container">
+      <span>© <span id="year">2026</span> <strong>Romanien Protection Limited</strong>. All rights reserved.</span>
+      <span>Professional Security Services · Lae, Papua New Guinea</span>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href=" https://youtube.com/@roma-nienprotectionltd?si=an1I1fVpIJVcyz0S" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://www.instagram.com/romanienprotections?knvt=MTFmZ3pyb3J6OHRtMg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61597385330728" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        <a href="https://telegram.org/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
+      </nav>
+    </div>
+  </footer>
+  
   <script>
     function toggleMenu(){const nav=document.getElementById('mainNav');const button=document.querySelector('.menu-toggle');const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');}
     document.addEventListener('click',function(e){if(!e.target.closest('.nav-group'))document.querySelectorAll('.nav-group[open]').forEach(x=>x.removeAttribute('open'));});
