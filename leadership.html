@@ -180,6 +180,24 @@
       .menu-toggle{display:block!important}
     }
 
+@media(max-width:420px){.process{grid-template-columns:1fr}.coverage-list{grid-template-columns:1fr}.hero-actions .btn{width:100%}}
+  
+    .nav .nav-group{position:relative}
+    .nav .nav-group>summary{cursor:pointer;list-style:none;font-size:.92rem;font-weight:700;color:#263852}
+    .nav .nav-group>summary::-webkit-details-marker{display:none}
+    .nav .nav-group>summary:after{content:' ▾';font-size:.75em}
+    .nav .nav-group[open] .dropdown{display:grid}
+    .nav .dropdown{display:none;position:absolute;top:28px;left:0;min-width:245px;max-height:70vh;overflow:auto;background:#fff;padding:10px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);z-index:30;gap:2px}
+    .nav .dropdown a{padding:8px 10px;border-radius:7px;font-size:.87rem;white-space:normal}
+    .nav .dropdown a:hover{background:#f4f6fa}
+    @media(max-width:850px){
+      .nav #mainNav{align-items:stretch}
+      .nav #mainNav .nav-group .dropdown{position:static;box-shadow:none;max-height:none;border:0;padding-left:14px}
+      .nav #mainNav .nav-group[open] .dropdown{display:grid}
+      .nav #mainNav .nav-group>summary{padding:8px 0}
+    }
+
+    
   </style>
 </head>
 <body>
